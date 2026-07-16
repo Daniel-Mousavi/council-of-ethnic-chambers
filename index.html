@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Council of Ethnic Chambers of Commerce — One Coalition. One Economy.</title>
+<meta name="description" content="Michigan's largest coalition of minority chambers of commerce — one table, one voice, representing the economic power of the state's diverse business communities.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --orange:#F39200;
+  --orange-bright:#FFAC33;
+  --orange-deep:#C97800;
+  --amber:#FFC96B;
+  --ink:#231F20;
+  --charcoal:#2B2B2B;
+  --slate:#4A4648;
+  --gray:#7C7A7B;
+  --mist:#A7A5A6;
+  --paper:#FFFFFF;
+  --cream:#FAF7F2;
+  --fog:#F3F1EE;
+  --maxw:1160px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Public Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.12;letter-spacing:-0.015em}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";display:block;width:26px;height:3px;background:var(--orange)}
+.eyebrow.center{justify-content:center}
+.eyebrow.center::after{content:"";display:block;width:26px;height:3px;background:var(--orange)}
+section{padding:104px 0}
+@media(max-width:760px){section{padding:72px 0}body{font-size:16px}}
+
+/* ---------- NAV ---------- */
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(35,31,32,.08)}
+.nav-inner{max-width:var(--maxw);margin:0 auto;padding:0 28px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{width:38px;height:38px;flex:none}
+.brand-name{font-family:'Sora',sans-serif;font-weight:700;font-size:14.5px;line-height:1.2;color:var(--ink)}
+.brand-name span{display:block;font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:9.5px;letter-spacing:.18em;color:var(--gray);text-transform:uppercase}
+.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links a{text-decoration:none;font-weight:600;font-size:14.5px;color:var(--slate);transition:color .2s}
+.nav-links a:hover{color:var(--orange-deep)}
+.nav-cta{background:var(--orange);color:#fff !important;padding:10px 20px;border-radius:100px;transition:background .2s !important}
+.nav-cta:hover{background:var(--orange-deep);color:#fff !important}
+@media(max-width:860px){.nav-links a:not(.nav-cta){display:none}}
+
+/* ---------- HERO ---------- */
+.hero{background:radial-gradient(1200px 640px at 78% 18%, #3a3230 0%, var(--ink) 55%);color:#fff;padding:0;overflow:hidden;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;min-height:640px;padding:80px 0}
+.hero h1{font-size:clamp(42px,5.6vw,68px);font-weight:800;color:#fff;margin:22px 0 24px}
+.hero h1 em{font-style:normal;color:var(--orange-bright)}
+.hero p.lede{font-size:clamp(17px,1.6vw,20px);color:#D9D5D2;max-width:560px;font-weight:400}
+.hero-ctas{display:flex;gap:16px;margin-top:38px;flex-wrap:wrap}
+.btn{display:inline-block;font-family:'Sora',sans-serif;font-weight:600;font-size:15.5px;text-decoration:none;padding:15px 30px;border-radius:100px;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-orange{background:var(--orange);color:var(--ink)}
+.btn-orange:hover{background:var(--orange-bright)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:var(--orange)}
+/* coalition ring */
+.ring-stage{position:relative;display:flex;align-items:center;justify-content:center}
+.ring{width:min(400px,80%);aspect-ratio:1;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring-core{position:absolute;text-align:center}
+.ring-core .num{font-family:'Sora',sans-serif;font-weight:800;font-size:76px;color:#fff;line-height:1}
+.ring-core .lbl{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.22em;color:var(--mist);text-transform:uppercase;margin-top:6px}
+@media(prefers-reduced-motion:reduce){.ring{animation:none}}
+@media(max-width:920px){.hero-grid{grid-template-columns:1fr;min-height:0;padding:72px 0 64px}.ring-stage{order:-1}.ring{width:min(280px,64%)}.ring-core .num{font-size:56px}}
+
+/* ---------- MISSION / VISION ---------- */
+.statement{padding:96px 0}
+.statement + .statement{padding-top:0}
+.statement h2{font-size:clamp(26px,3.1vw,38px);font-weight:700;max-width:980px;margin-top:20px;color:var(--charcoal)}
+.statement h2 strong{color:var(--orange-deep);font-weight:700}
+.mission-block{background:var(--cream)}
+
+/* ---------- STATS BAND ---------- */
+.stats{background:var(--ink);color:#fff;padding:64px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:center}
+.stat .big{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(34px,3.6vw,52px);color:var(--orange-bright);line-height:1.05}
+.stat .cap{color:#CFCBC8;font-size:14.5px;margin-top:8px;font-weight:500}
+@media(max-width:760px){.stats-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- PILLARS ---------- */
+.section-head{max-width:760px;margin-bottom:56px}
+.section-head h2{font-size:clamp(30px,3.4vw,42px);font-weight:800;margin-top:18px}
+.section-head p{color:var(--slate);margin-top:14px;font-size:17.5px}
+.pillars-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.pillar{background:var(--paper);border:1px solid rgba(35,31,32,.09);border-radius:18px;padding:36px 34px 32px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.pillar::before{content:"";position:absolute;top:0;left:0;right:0;height:5px}
+.pillar:hover{transform:translateY(-5px);box-shadow:0 18px 44px -18px rgba(35,31,32,.28)}
+.pillar:nth-child(1)::before{background:var(--orange)}
+.pillar:nth-child(2)::before{background:var(--ink)}
+.pillar:nth-child(3)::before{background:var(--amber)}
+.pillar:nth-child(4)::before{background:var(--gray)}
+.pillar .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gray)}
+.pillar h3{font-size:22px;font-weight:700;margin:10px 0 12px}
+.pillar p{color:var(--slate);font-size:15.5px}
+.pillars-band{background:var(--fog)}
+@media(max-width:760px){.pillars-grid{grid-template-columns:1fr}}
+
+/* ---------- MEMBERS ---------- */
+.members-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.member{background:var(--paper);border:1px solid rgba(35,31,32,.09);border-radius:16px;padding:28px 24px;display:flex;flex-direction:column;gap:16px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.member:hover{transform:translateY(-4px);border-color:var(--orange);box-shadow:0 14px 34px -16px rgba(243,146,0,.35)}
+.badge{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:'Sora',sans-serif;font-weight:800;font-size:16px;letter-spacing:.02em;color:#fff}
+.member h3{font-size:16.5px;font-weight:700;line-height:1.32}
+.b1{background:var(--orange)} .b2{background:var(--ink)} .b3{background:var(--gray)} .b4{background:var(--orange-deep)}
+.b5{background:var(--charcoal)} .b6{background:var(--amber);color:var(--ink)} .b7{background:var(--mist);color:var(--ink)} .b8{background:var(--orange)}
+.b9{background:var(--slate)} .b10{background:var(--orange-deep)} .b11{background:var(--amber);color:var(--ink)}
+@media(max-width:1000px){.members-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.members-grid{grid-template-columns:1fr}}
+
+/* ---------- IMPACT ---------- */
+.impact{background:var(--cream)}
+.impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.impact-card{background:var(--paper);border:1px solid rgba(35,31,32,.09);border-radius:18px;padding:34px 30px;transition:transform .25s,box-shadow .25s}
+.impact-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px -18px rgba(35,31,32,.22)}
+.impact-card .fig{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(34px,3.2vw,44px);color:var(--orange-deep);line-height:1.05;letter-spacing:-0.02em}
+.impact-card .what{font-weight:700;font-size:16px;color:var(--ink);margin-top:12px;line-height:1.35}
+.impact-card .how{color:var(--slate);font-size:14px;margin-top:8px}
+.impact-note{margin-top:36px;background:var(--ink);color:#D9D5D2;border-radius:16px;padding:26px 30px;display:flex;gap:18px;align-items:flex-start}
+.impact-note .bar{width:5px;align-self:stretch;background:var(--orange);border-radius:3px;flex:none}
+.impact-note strong{color:var(--orange-bright)}
+.impact-src{margin-top:22px;font-size:12.5px;color:var(--gray)}
+@media(max-width:900px){.impact-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.impact-grid{grid-template-columns:1fr}}
+
+/* ---------- THE CASE ---------- */
+.case-band{background:var(--ink);color:#fff}
+.case-band .section-head h2{color:#fff}
+.case-band .section-head p{color:#CFCBC8}
+.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid rgba(255,255,255,.14)}
+.case-item{padding:40px 36px 40px 0;border-bottom:1px solid rgba(255,255,255,.14);display:flex;gap:24px}
+.case-item:nth-child(odd){border-right:1px solid rgba(255,255,255,.14);padding-right:44px}
+.case-item:nth-child(even){padding-left:44px}
+.case-num{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--orange-bright);font-size:14px;padding-top:6px}
+.case-item h3{font-size:20px;font-weight:700;color:#fff;margin-bottom:10px}
+.case-item p{color:#CFCBC8;font-size:15.5px}
+@media(max-width:860px){.case-grid{grid-template-columns:1fr}.case-item:nth-child(odd){border-right:none;padding-right:0}.case-item:nth-child(even){padding-left:0}}
+
+/* ---------- PARTNER CTA ---------- */
+.partner{background:linear-gradient(120deg,var(--orange-deep) 0%,var(--orange) 46%,var(--orange-bright) 100%);color:var(--ink);position:relative;overflow:hidden}
+.partner .ring-bg{position:absolute;right:-120px;top:50%;transform:translateY(-50%);width:520px;opacity:.16;pointer-events:none}
+.partner-inner{position:relative;max-width:720px}
+.partner .eyebrow{color:var(--ink)}
+.partner .eyebrow::before{background:var(--ink)}
+.partner h2{font-size:clamp(32px,3.8vw,48px);font-weight:800;margin:18px 0 18px}
+.partner p{font-size:18px;font-weight:500;max-width:600px}
+.btn-dark{background:var(--ink);color:#fff;margin-top:34px}
+.btn-dark:hover{background:var(--charcoal)}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--ink);color:#B9B5B2;padding:72px 0 40px;font-size:14.5px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.12)}
+.footer-brand{font-family:'Sora',sans-serif;font-weight:700;font-size:17px;color:#fff;margin-bottom:14px}
+.footer-tag{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:18px}
+footer h4{font-family:'Sora',sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin-bottom:16px}
+footer ul{list-style:none}
+footer li{margin-bottom:10px}
+footer a{text-decoration:none;transition:color .2s}
+footer a:hover{color:var(--orange-bright)}
+.footer-bottom{padding-top:32px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#8E8A88}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <g>
+          <circle cx="50" cy="14" r="9" fill="#F39200"/>
+          <circle cx="75" cy="25" r="9" fill="#A7A5A6"/>
+          <circle cx="86" cy="50" r="9" fill="#231F20"/>
+          <circle cx="75" cy="75" r="9" fill="#F39200"/>
+          <circle cx="50" cy="86" r="9" fill="#A7A5A6"/>
+          <circle cx="25" cy="75" r="9" fill="#231F20"/>
+          <circle cx="14" cy="50" r="9" fill="#F39200"/>
+          <circle cx="25" cy="25" r="9" fill="#231F20"/>
+        </g>
+      </svg>
+      <span class="brand-name">Council of Ethnic Chambers<span>of Commerce</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#pillars">What We Do</a>
+      <a href="#members">The Coalition</a>
+      <a href="#impact">Economic Impact</a>
+      <a href="#case">Why It Matters</a>
+      <a class="nav-cta" href="#partner">Partner With Us</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Council of Ethnic Chambers of Commerce</div>
+      <h1>One coalition.<br><em>One economy.</em></h1>
+      <p class="lede">Michigan's largest coalition of minority chambers of commerce — one table, one voice, representing the economic power of the state's diverse business communities.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-orange" href="#partner">Partner With the Council →</a>
+        <a class="btn btn-ghost" href="#members">Meet the Coalition</a>
+      </div>
+    </div>
+    <div class="ring-stage" aria-hidden="true">
+      <svg class="ring" viewBox="0 0 200 200">
+        <!-- 11 arcs, one per member chamber -->
+        <g fill="none" stroke-width="13" stroke-linecap="round">
+          <path d="M 104.4 16.1 A 84 84 0 0 1 141.7 27.1" stroke="#F39200"/>
+          <path d="M 149.0 31.8 A 84 84 0 0 1 174.5 61.2" stroke="#A7A5A6"/>
+          <path d="M 178.1 69.2 A 84 84 0 0 1 183.7 107.6" stroke="#4A4648"/>
+          <path d="M 182.4 116.3 A 84 84 0 0 1 166.3 151.6" stroke="#FFC96B"/>
+          <path d="M 160.5 158.3 A 84 84 0 0 1 127.9 179.2" stroke="#F39200"/>
+          <path d="M 119.4 181.7 A 84 84 0 0 1 80.6 181.7" stroke="#A7A5A6"/>
+          <path d="M 72.1 179.2 A 84 84 0 0 1 39.5 158.3" stroke="#C97800"/>
+          <path d="M 33.7 151.6 A 84 84 0 0 1 17.6 116.3" stroke="#FFFFFF"/>
+          <path d="M 16.3 107.6 A 84 84 0 0 1 21.9 69.2" stroke="#F39200"/>
+          <path d="M 25.5 61.2 A 84 84 0 0 1 51.0 31.8" stroke="#4A4648"/>
+          <path d="M 58.3 27.1 A 84 84 0 0 1 95.6 16.1" stroke="#FFC96B"/>
+        </g>
+      </svg>
+      <div class="ring-core">
+        <div class="num">11</div>
+        <div class="lbl">Chambers.<br>One Table.</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="statement mission-block reveal" id="about">
+  <div class="wrap">
+    <div class="eyebrow">Our Mission</div>
+    <h2>The Council of Ethnic Chambers of Commerce unites Michigan's minority chambers of commerce into <strong>a single economic coalition</strong> — aligning the voice, data, and market power of the state's diverse business communities to expand access to capital, procurement, and opportunity, and to advance minority-owned enterprise as a driving force of Michigan's economy.</h2>
+  </div>
+</section>
+
+<section class="statement reveal">
+  <div class="wrap">
+    <div class="eyebrow">Our Vision</div>
+    <h2>A Michigan where minority-owned businesses <strong>compete, grow, and lead at full scale</strong> — and where the Council stands as the definitive coalition representing their collective economic power.</h2>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><div class="big" data-count="11">0</div><div class="cap">Member chambers of commerce</div></div>
+    <div class="stat reveal"><div class="big">1</div><div class="cap">Statewide economic voice</div></div>
+    <div class="stat reveal"><div class="big">15,000+</div><div class="cap">Michigan businesses represented collectively</div></div>
+    <div class="stat reveal"><div class="big">Every</div><div class="cap">Region and sector of Michigan</div></div>
+  </div>
+</div>
+
+<section class="pillars-band" id="pillars">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">What the Council Delivers</div>
+      <h2>Economic infrastructure, not events.</h2>
+      <p>The Council concentrates the strength of its member chambers into four kinds of statewide leverage.</p>
+    </div>
+    <div class="pillars-grid">
+      <div class="pillar reveal">
+        <div class="tag">Voice</div>
+        <h3>A Unified Economic Voice</h3>
+        <p>One statewide voice for minority-owned business in policy, procurement, and economic development — speaking with the weight of Michigan's diverse business communities combined.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="tag">Capital</div>
+        <h3>Capital &amp; Procurement Access</h3>
+        <p>Connecting member chambers and their businesses to contracting opportunities, supplier certification, and capital pipelines across corporate and public markets.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="tag">Data</div>
+        <h3>Economic Data &amp; Intelligence</h3>
+        <p>Building the collective data authority on Michigan's minority business economy — so that when decision-makers ask, the answer comes from the Council.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="tag">Convening</div>
+        <h3>Statewide Convening Power</h3>
+        <p>Bringing chambers, corporations, and government to one table — convening the relationships and markets that drive inclusive economic growth.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="members">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">The Coalition</div>
+      <h2>Eleven chambers. One table.</h2>
+      <p>The Council unites Michigan's leading minority chambers of commerce and business organizations into one statewide economic body — collectively representing more than 15,000 businesses across every region and sector of Michigan's economy.</p>
+    </div>
+    <div class="members-grid">
+      <div class="member reveal"><div class="badge b1">AA</div><h3>American Arab Chamber of Commerce</h3></div>
+      <div class="member reveal"><div class="badge b2">AP</div><h3>Asian Pacific American Chamber of Commerce</h3></div>
+      <div class="member reveal"><div class="badge b3">DC</div><h3>Detroit Chinese Business Association</h3></div>
+      <div class="member reveal"><div class="badge b4">MH</div><h3>Michigan Hispanic Chamber of Commerce</h3></div>
+      <div class="member reveal"><div class="badge b5">MB</div><h3>Michigan Black Business Alliance</h3></div>
+      <div class="member reveal"><div class="badge b6">AL</div><h3>Albanian American Chamber of Commerce</h3></div>
+      <div class="member reveal"><div class="badge b7">PH</div><h3>The Philippine Chamber of Commerce Michigan</h3></div>
+      <div class="member reveal"><div class="badge b8">TA</div><h3>Taiwanese American Chamber of Commerce Michigan</h3></div>
+      <div class="member reveal"><div class="badge b9">IA</div><h3>Indo-Asian Chamber of Commerce</h3></div>
+      <div class="member reveal"><div class="badge b10">JB</div><h3>Japanese Business Society</h3></div>
+      <div class="member reveal"><div class="badge b11">IC</div><h3>Indian Chamber of Commerce</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="impact" id="impact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">The Economic Footprint</div>
+      <h2>The communities we represent power Michigan's economy.</h2>
+      <p>Immigrant, first- and second-generation, and minority-owned businesses aren't a niche of Michigan's economy — they are a pillar of it. The numbers make the case.</p>
+    </div>
+    <div class="impact-grid">
+      <div class="impact-card reveal">
+        <div class="fig">$67.8B</div>
+        <div class="what">Contributed to Michigan's GDP by immigrants in 2022</div>
+        <div class="how">Nearly 10% of the state's total economic output.</div>
+      </div>
+      <div class="impact-card reveal">
+        <div class="fig">217,000+</div>
+        <div class="what">Minority-owned businesses across Michigan</div>
+        <div class="how">From storefronts and suppliers to high-growth firms, in every county and sector.</div>
+      </div>
+      <div class="impact-card reveal">
+        <div class="fig">46,200</div>
+        <div class="what">Immigrant entrepreneurs building companies in Michigan</div>
+        <div class="how">Creating jobs and business income across the state.</div>
+      </div>
+      <div class="impact-card reveal">
+        <div class="fig">$23.1B</div>
+        <div class="what">Annual spending power held by Michigan's immigrant households</div>
+        <div class="how">Circulating through local businesses, main streets, and neighborhoods.</div>
+      </div>
+      <div class="impact-card reveal">
+        <div class="fig">$8.1B</div>
+        <div class="what">Paid in federal, state, and local taxes by immigrant households in 2022</div>
+        <div class="how">Funding the schools, roads, and services every Michigander relies on.</div>
+      </div>
+      <div class="impact-card reveal">
+        <div class="fig">57.7%</div>
+        <div class="what">Of Michigan's population growth over the past decade came from immigrants</div>
+        <div class="how">The talent pipeline behind the state's economic future.</div>
+      </div>
+    </div>
+    <div class="impact-note reveal">
+      <div class="bar"></div>
+      <div>Even these numbers <strong>understate the story</strong>. Federal data does not classify several of the communities at our table — including Arab Americans — as minorities, leaving their businesses uncounted in official statistics. It's one more reason the Council is building the definitive data authority on Michigan's diverse business economy.</div>
+    </div>
+    <div class="impact-src reveal">Sources: American Immigration Council &amp; Michigan Global Talent Coalition, <em>Contributions of New Americans in Michigan</em> (2024, reflecting 2022 data); U.S. Census Bureau, Annual Business Survey &amp; Nonemployer Statistics by Demographics (2022), via SBA Office of Advocacy.</div>
+  </div>
+</section>
+
+<section class="case-band" id="case">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Why It Matters</div>
+      <h2>Why we come to one table.</h2>
+    </div>
+    <div class="case-grid">
+      <div class="case-item reveal">
+        <div class="case-num">01</div>
+        <div>
+          <h3>Scale changes outcomes</h3>
+          <p>No single chamber can speak for minority business statewide. Together, the Council speaks with the combined weight of Michigan's diverse business communities — and gets a different kind of hearing.</p>
+        </div>
+      </div>
+      <div class="case-item reveal">
+        <div class="case-num">02</div>
+        <div>
+          <h3>Power follows data</h3>
+          <p>When Lansing, corporate Michigan, or the media ask what minority-owned business needs, the answer should come from one authoritative table — backed by the Council's collective intelligence.</p>
+        </div>
+      </div>
+      <div class="case-item reveal">
+        <div class="case-num">03</div>
+        <div>
+          <h3>Opportunity must reach every community</h3>
+          <p>From Dearborn to Detroit to Grand Rapids, the Council's member chambers reach the entrepreneurs and neighborhoods that power the state — in every language they do business in.</p>
+        </div>
+      </div>
+      <div class="case-item reveal">
+        <div class="case-num">04</div>
+        <div>
+          <h3>Diverse communities build Michigan's growth</h3>
+          <p>Minority-owned businesses are builders of the state's economic future. The Council exists to make that leadership visible, connected, and impossible to overlook.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="partner" id="partner">
+  <svg class="ring-bg" viewBox="0 0 200 200" aria-hidden="true">
+    <g fill="none" stroke="#231F20" stroke-width="13" stroke-linecap="round">
+      <path d="M 104.4 16.1 A 84 84 0 0 1 141.7 27.1"/>
+      <path d="M 149.0 31.8 A 84 84 0 0 1 174.5 61.2"/>
+      <path d="M 178.1 69.2 A 84 84 0 0 1 183.7 107.6"/>
+      <path d="M 182.4 116.3 A 84 84 0 0 1 166.3 151.6"/>
+      <path d="M 160.5 158.3 A 84 84 0 0 1 127.9 179.2"/>
+      <path d="M 119.4 181.7 A 84 84 0 0 1 80.6 181.7"/>
+      <path d="M 72.1 179.2 A 84 84 0 0 1 39.5 158.3"/>
+      <path d="M 33.7 151.6 A 84 84 0 0 1 17.6 116.3"/>
+      <path d="M 16.3 107.6 A 84 84 0 0 1 21.9 69.2"/>
+      <path d="M 25.5 61.2 A 84 84 0 0 1 51.0 31.8"/>
+      <path d="M 58.3 27.1 A 84 84 0 0 1 95.6 16.1"/>
+    </g>
+  </svg>
+  <div class="wrap partner-inner reveal">
+    <div class="eyebrow">Partner With the Council</div>
+    <h2>Take a seat at the table.</h2>
+    <p>Michigan's diverse communities are builders of the state's economic growth. Partnering with the Council connects your organization to that growth — to a statewide network of chambers, businesses, and economic leaders, and to the convening power that increasingly defines Michigan's inclusive economy.</p>
+    <a class="btn btn-dark" href="#partner">Start the Conversation →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Council of Ethnic Chambers of Commerce</div>
+        <div class="footer-tag">One Coalition. One Economy.</div>
+        <p>Michigan's largest coalition of minority chambers of commerce — collectively representing more than 15,000 businesses and advancing minority-owned enterprise as a driving force of the state's economy.</p>
+      </div>
+      <div>
+        <h4>The Council</h4>
+        <ul>
+          <li><a href="#about">Mission &amp; Vision</a></li>
+          <li><a href="#pillars">What We Do</a></li>
+          <li><a href="#members">Member Chambers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get Involved</h4>
+        <ul>
+          <li><a href="#partner">Partner With Us</a></li>
+          <li><a href="#partner">Corporate Engagement</a></li>
+          <li><a href="#partner">Government &amp; Civic Partners</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Council of Ethnic Chambers of Commerce. All rights reserved.</div>
+      <div>One table. One voice. One economy.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// scroll reveal
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+},{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// count-up for the "8"
+const counter = document.querySelector('[data-count]');
+if(counter){
+  const co = new IntersectionObserver((es)=>{
+    es.forEach(e=>{
+      if(!e.isIntersecting) return;
+      co.disconnect();
+      const target = +counter.dataset.count; let v = 0;
+      const step = ()=>{ v++; counter.textContent = v; if(v<target) setTimeout(step,110); };
+      step();
+    });
+  },{threshold:.6});
+  co.observe(counter);
+}
+</script>
+</body>
+</html>
